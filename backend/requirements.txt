@@ -1,0 +1,16 @@
+flask>=2.2.5
+flask-cors>=3.0.10
+torch>=2.0.0
+sentence-transformers>=2.2.2
+rapidfuzz>=3.0.0
+
+# Dependencies often pulled by sentence-transformers or transformers
+numpy>=1.23.0
+scipy>=1.10.0
+scikit-learn>=1.2.0
+transformers>=4.30.0
+tokenizers>=0.13.3
+tqdm>=4.65.0
+requests>=2.28.0
+regex>=2023.0.0
+pickle5; python_version < '3.8'
